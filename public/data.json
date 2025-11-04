@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Sci-Fi Spaceship",
+    "category": "Vehicles",
+    "description": "Low-poly spaceship for space shooter games. PBR materials included.",
+    "thumbnailUrl": "https://i.ibb.co.com/hJsYK4Z5/photo-1628126235206-5260b9ea6441.jpg",
+    "created_by": "artist@example.com",
+    "created_at": "2025-11-03T00:00:00Z",
+    "downloads": 0
+  },
+  {
+    "name": "Fantasy Sword",
+    "category": "Weapons",
+    "description": "Stylized sword with hand-painted textures for RPG games.",
+    "thumbnailUrl": "https://i.ibb.co.com/cSpWYJFn/photo-1761050913286-3ed6a6cb74a9.jpg",
+    "created_by": "blacksmith3d@example.com",
+    "created_at": "2025-11-03T00:00:00Z",
+    "downloads": 0
+  },
+  {
+    "name": "Cyberpunk Car",
+    "category": "Vehicles",
+    "description": "Futuristic car model with neon lighting and emissive materials.",
+    "thumbnailUrl": "https://i.ibb.co.com/fGvqDjM1/photo-1630769660701-3454835913dc.jpg",
+    "created_by": "neonartist@example.com",
+    "created_at": "2025-11-03T00:00:00Z",
+    "downloads": 0
+  },
+  {
+    "name": "Alien Creature",
+    "category": "Characters",
+    "description": "Animated alien creature for sci-fi games and cinematic projects.",
+    "thumbnailUrl": "https://i.ibb.co.com/NnW6500v/photo-1541873676-a18131494184.jpg",
+    "created_by": "creaturelab@example.com",
+    "created_at": "2025-11-03T00:00:00Z",
+    "downloads": 0
+  },
+  {
+    "name": "Medieval Shield",
+    "category": "Weapons",
+    "description": "Detailed medieval shield with metal and wood PBR materials.",
+    "thumbnailUrl": "https://i.ibb.co.com/QjjRwJcn/photo-1661685991719-f56055164620.jpg",
+    "created_by": "knightworks@example.com",
+    "created_at": "2025-11-03T00:00:00Z",
+    "downloads": 0
+  },
+  {
+    "name": "Cartoon Cat",
+    "category": "Characters",
+    "description": "Cute cartoon cat character rigged for animation and games.",
+    "thumbnailUrl": "https://i.ibb.co.com/JWNG7vkB/photo-1626602411110-fbcb070cf67e.jpg",
+    "created_by": "toonanime@example.com",
+    "created_at": "2025-11-03T00:00:00Z",
+    "downloads": 0
+  },
+  {
+    "name": "Old Wooden House",
+    "category": "Buildings",
+    "description": "Abandoned wooden house perfect for horror and survival games.",
+    "thumbnailUrl": "https://i.ibb.co.com/35D36xW4/photo-1593857389276-7c794900c90f.jpg",
+    "created_by": "ghostenv@example.com",
+    "created_at": "2025-11-03T00:00:00Z",
+    "downloads": 0
+  },
+  {
+    "name": "Magic Potion Bottles",
+    "category": "Props",
+    "description": "Set of colorful potion bottles with transparent glass textures.",
+    "thumbnailUrl": "https://i.ibb.co.com/Hj9wjLF/photo-1697479665524-3e06cf37b2b7.jpg",
+    "created_by": "fantasyassets@example.com",
+    "created_at": "2025-11-03T00:00:00Z",
+    "downloads": 0
+  },
+  {
+    "name": "Stylized Tree Pack",
+    "category": "Nature",
+    "description": "Hand-painted trees optimized for mobile and stylized games.",
+    "thumbnailUrl": "https://i.ibb.co.com/vx3h6DJC/photo-1703738352792-951af9706296.jpg",
+    "created_by": "natureart@example.com",
+    "created_at": "2025-11-03T00:00:00Z",
+    "downloads": 0
+  }
+]
